@@ -1,0 +1,5 @@
+{
+  "name": "Voice Phone Automator",
+  "description": "A futuristic voice assistant that uses Gemini Live to simulate phone software automation through natural conversation.",
+  "requestFramePermissions": ["microphone", "screen-wake-lock"]
+}
